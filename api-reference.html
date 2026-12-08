@@ -14,7 +14,7 @@
 
     <script src="dist/handlebars.runtime-NWIB6V2M.js"></script>
     <script src="dist/handlebars.templates-K7URE6B4.js"></script>
-    <script src="dist/sidebar_items-FD6E44E7.js"></script>
+    <script src="dist/sidebar_items-243686CD.js"></script>
     <script src="docs_config.js"></script>
     <script async src="dist/html-PVRIOB7F.js"></script>
 
@@ -156,15 +156,6 @@ Pages
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plasusible.Test.Support.DNSServer.html" translate="no">Plasusible.Test.Support.DNSServer</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>A simple DNS server that responds to TXT queries with fixed sample values.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
     <a href="Plausible.html" translate="no">Plausible</a>
 
   </div>
@@ -188,6 +179,25 @@ Pages
   </div>
 
     <div class="summary-synopsis"><p>Schema for annotations. Annotations are notes attached to a point on the graph.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.ApiRequestLog.html" translate="no">Plausible.ApiRequestLog</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Log of the API requests made with a credential, kept to measure API usage
+per team for billing.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.ApiRequestLog.Entry.html" translate="no">Plausible.ApiRequestLog.Entry</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>ClickHouse schema for the <code class="inline">api_request_log</code> table.</p></div>
 
 </div>
 <div class="summary-row">
@@ -590,6 +600,89 @@ output is aggregated, no customer identifiers.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.html" translate="no">Plausible.Billing.PaddleBilling</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Entry point to the Paddle Billing integration: the HTTP client, webhook
+handling and the mix tasks that talk to Billing API all live under this namespace.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.Api.html" translate="no">Plausible.Billing.PaddleBilling.Api</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Paddle Billing API HTTP client.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.Migration.html" translate="no">Plausible.Billing.PaddleBilling.Migration</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Tooling for migrating from Paddle Classic to Paddle Billing.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.Subscription.html" translate="no">Plausible.Billing.PaddleBilling.Subscription</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Schema representing Paddle Billing subscription.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.SubscriptionEvent.html" translate="no">Plausible.Billing.PaddleBilling.SubscriptionEvent</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Schema representing processed Paddle Billing events.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.WebhookFailure.html" translate="no">Plausible.Billing.PaddleBilling.WebhookFailure</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Schema representing a Paddle Billing webhook that passed signature
+verification but could not be processed.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.WebhookFixtures.html" translate="no">Plausible.Billing.PaddleBilling.WebhookFixtures</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Builders of Paddle Billing webhook events and signed webhook requests.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.WebhookSignature.html" translate="no">Plausible.Billing.PaddleBilling.WebhookSignature</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Verifies the <code class="inline">Paddle-Signature</code> header of Paddle Billing webhooks.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleBilling.Webhooks.html" translate="no">Plausible.Billing.PaddleBilling.Webhooks</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Handles Paddle Billing <code class="inline">subscription.created</code> and <code class="inline">subscription.updated</code> events.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.Billing.PaddleClassic.html" translate="no">Plausible.Billing.PaddleClassic</a>
 
   </div>
@@ -614,6 +707,18 @@ handling and the mix tasks that talk to Classic all live under this namespace.</
   </div>
 
     <div class="summary-synopsis"><p>This module mocks API requests made to Paddle in the :dev environment.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Billing.PaddleClassic.PriceDump.html" translate="no">Plausible.Billing.PaddleClassic.PriceDump</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A task module for fetching prices via API and generating a local 
+JSON plan -&gt; price mapping for Paddle Classic live and sandbox
+environments as well as a JSON for determining which plans are
+multi-currency and which aren't.</p></div>
 
 </div>
 <div class="summary-row">
@@ -1299,6 +1404,17 @@ They are distinguished by event name.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Factory.BillingModeStrategy.html" translate="no">Plausible.Factory.BillingModeStrategy</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>ExMachina insert strategy. With <code class="inline">BILLING_SUBSCRIPTIONS=1</code> it turns
+Classic subscriptions into Paddle Billing ones on insert, so the whole
+test suite can run against Billing subscriptions.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.File.html" translate="no">Plausible.File</a>
 
   </div>
@@ -1457,24 +1573,6 @@ creating and deleting funnel definitions.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.HelpScout.html" translate="no">Plausible.HelpScout</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>HelpScout callback API logic.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="Plausible.HelpScout.Vault.html" translate="no">Plausible.HelpScout.Vault</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>Provides a vault that will be used to encrypt/decrypt the stored HelpScout API access tokens.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
     <a href="Plausible.Helpers.JSON.html" translate="no">Plausible.Helpers.JSON</a>
 
   </div>
@@ -1499,6 +1597,16 @@ See: <a href="Plausible.IP.Tools.Registry.html"><code class="inline">Plausible.I
   </div>
 
     <div class="summary-synopsis"><p>Compile-time-only helpers for <a href="Plausible.IP.Tools.html"><code class="inline">Plausible.IP.Tools</code></a>. </p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.IP.ToolsInterface.html" translate="no">Plausible.IP.ToolsInterface</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Behaviour for the address check in <a href="Plausible.SSRF.html"><code class="inline">Plausible.SSRF</code></a>, so that tests running a
+server of their own can allow its address.</p></div>
 
 </div>
 <div class="summary-row">
@@ -1709,7 +1817,7 @@ are uniformly either buffered in batches (to Clickhouse) or dropped
 
   </div>
 
-    <div class="summary-synopsis"><p>Sets up telemetry for remote calls to persistor via <a href="https://hexdocs.pm/finch/0.23.0/Finch.Telemetry.html"><code class="inline">Finch.Telemetry</code></a> events.</p></div>
+    <div class="summary-synopsis"><p>Sets up telemetry for remote calls to persistor via <a href="https://hexdocs.pm/finch/0.25.0/Finch.Telemetry.html"><code class="inline">Finch.Telemetry</code></a> events.</p></div>
 
 </div>
 <div class="summary-row">
@@ -2703,17 +2811,6 @@ user, supporting alphanumeric or traffic-based sorting over the last 24 hours.</
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.Stats.Dashboard.QueryParser.html" translate="no">Plausible.Stats.Dashboard.QueryParser</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>Parses a dashboard query string into <code class="inline">%ParsedQueryParams{}</code>. Note that
-<code class="inline">metrics</code> and <code class="inline">dimensions</code> do not exist at this step yet, and are expected
-to be filled in by each specific report.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
     <a href="Plausible.Stats.DateTimeRange.html" translate="no">Plausible.Stats.DateTimeRange</a>
 
   </div>
@@ -2745,7 +2842,8 @@ to be filled in by each specific report.</p></div>
 
   </div>
 
-    <div class="summary-synopsis"><p>A module for parsing filters used in stat queries.</p></div>
+    <div class="summary-synopsis"><p>Functions for working with parsed filter trees in stats queries. See
+<a href="Plausible.Stats.Filters.Parser.html"><code class="inline">Plausible.Stats.Filters.Parser</code></a> for parsing.</p></div>
 
 </div>
 <div class="summary-row">
@@ -2759,12 +2857,57 @@ to be filled in by each specific report.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Stats.Filters.Parser.html" translate="no">Plausible.Stats.Filters.Parser</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Parses filters in the Stats API v2 format into filter trees.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.Filters.Validations.html" translate="no">Plausible.Stats.Filters.Validations</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Validations for parsed filter trees that every stats query type shares.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.Stats.Funnel.html" translate="no">Plausible.Stats.Funnel</a>
 
   </div>
 
     <div class="summary-synopsis"><p>Module responsible for funnel evaluation, i.e. building and executing
 ClickHouse funnel query based on <a href="Plausible.Funnel.html"><code class="inline">Plausible.Funnel</code></a> definition.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.html" translate="no">Plausible.Stats.FunnelQuery</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A query that evaluates a saved funnel.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.Builder.html" translate="no">Plausible.Stats.FunnelQuery.Builder</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Builds a <code class="inline">%FunnelQuery{}</code> from <code class="inline">%FunnelQuery.ParsedParams{}</code>.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.FunnelQuery.DashboardParser.html" translate="no">Plausible.Stats.FunnelQuery.DashboardParser</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Parses the params of a dashboard funnel query into <code class="inline">%FunnelQuery.ParsedParams{}</code>.</p></div>
 
 </div>
 <div class="summary-row">
@@ -2831,7 +2974,7 @@ for dimensions, filters and metrics used in import table queries</p></div>
   </div>
 
     <div class="summary-synopsis"><p>[DEPRECATED] Stats API v2 handles &quot;intervals&quot; as time dimensions.
-See <code class="inline">Plausible.Stats.ApiQueryParser.parse_dimensions/1</code>.</p></div>
+See <code class="inline">Plausible.Stats.Query.ApiParser.parse_dimensions/1</code>.</p></div>
 
 </div>
 <div class="summary-row">
@@ -2876,7 +3019,7 @@ See <code class="inline">Plausible.Stats.ApiQueryParser.parse_dimensions/1</code
 
   </div>
 
-    <div class="summary-synopsis"><p>Deprecated module. See ApiQueryParser for list of valid dimensions</p></div>
+    <div class="summary-synopsis"><p>Deprecated module. See Query.ApiParser for list of valid dimensions</p></div>
 
 </div>
 <div class="summary-row">
@@ -2919,7 +3062,7 @@ are used when site does not have engagement data for the requested dates.</p></d
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.Stats.QueryBuilder.html" translate="no">Plausible.Stats.QueryBuilder</a>
+    <a href="Plausible.Stats.Query.Builder.html" translate="no">Plausible.Stats.Query.Builder</a>
 
   </div>
 
@@ -2928,7 +3071,18 @@ are used when site does not have engagement data for the requested dates.</p></d
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.Stats.QueryOptimizer.html" translate="no">Plausible.Stats.QueryOptimizer</a>
+    <a href="Plausible.Stats.Query.DashboardParser.html" translate="no">Plausible.Stats.Query.DashboardParser</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Parses a dashboard query string into <code class="inline">%ParsedParams{}</code>. Note that
+<code class="inline">metrics</code> and <code class="inline">dimensions</code> do not exist at this step yet, and are expected
+to be filled in by each specific report.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.Query.Optimizer.html" translate="no">Plausible.Stats.Query.Optimizer</a>
 
   </div>
 
@@ -2937,16 +3091,7 @@ are used when site does not have engagement data for the requested dates.</p></d
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.Stats.QueryPeriod.html" translate="no">Plausible.Stats.QueryPeriod</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>Builds the time range covered by a stats query from parsed parameters.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="Plausible.Stats.QueryResult.html" translate="no">Plausible.Stats.QueryResult</a>
+    <a href="Plausible.Stats.Query.Result.html" translate="no">Plausible.Stats.Query.Result</a>
 
   </div>
 
@@ -2956,12 +3101,33 @@ is responsible for building it from database query results.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Plausible.Stats.QueryRunner.html" translate="no">Plausible.Stats.QueryRunner</a>
+    <a href="Plausible.Stats.Query.Runner.html" translate="no">Plausible.Stats.Query.Runner</a>
 
   </div>
 
     <div class="summary-synopsis"><p>This module is responsible for executing a Plausible.Stats.Query
 and gathering results.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.QueryCore.html" translate="no">Plausible.Stats.QueryCore</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The fields that every stats query type shares, for example the sites, the
+time range and the filters. Each query type converts itself with <code class="inline">to_core/1</code>,
+so that the low-level stats code works with all of them.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Stats.QueryPeriod.html" translate="no">Plausible.Stats.QueryPeriod</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Parses the <code class="inline">date_range</code> input of a stats query, and builds the time range
+that the query covers.</p></div>
 
 </div>
 <div class="summary-row">
@@ -3166,8 +3332,7 @@ period.</p></div>
 
   </div>
 
-    <div class="summary-synopsis"><p>Service for inviting new or existing users to a sites, including ownershhip
-transfers.</p></div>
+    <div class="summary-synopsis"><p>Service for inviting guest members to sites.</p></div>
 
 </div>
 <div class="summary-row">
@@ -3304,7 +3469,7 @@ for rendering the team management screen.</p></div>
 
   </div>
 
-    <div class="summary-synopsis"><p>Service for transferring sites.</p></div>
+    <div class="summary-synopsis"><p>Service for moving sites between teams.</p></div>
 
 </div>
 <div class="summary-row">
@@ -3345,6 +3510,15 @@ for rendering the team management screen.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="Plausible.Test.Support.DNSServer.html" translate="no">Plausible.Test.Support.DNSServer</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A simple DNS server that responds to TXT queries with fixed sample values.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="Plausible.Test.Support.HTML.html" translate="no">Plausible.Test.Support.HTML</a>
 
   </div>
@@ -3380,6 +3554,15 @@ re-record the cassettes anyway).</p></div>
   </div>
 
     <div class="summary-synopsis"><p>Helper for setting up Sentry test mode in ExUnit tests.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="Plausible.Test.Support.TLSServer.html" translate="no">Plausible.Test.Support.TLSServer</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Bypass-like HTTPS server for <a href="Plausible.SSRF.html"><code class="inline">Plausible.SSRF</code></a> tests, which only speaks HTTPS.</p></div>
 
 </div>
 <div class="summary-row">
@@ -3727,6 +3910,15 @@ sent us engagement data in the past.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="PlausibleWeb.Api.PaddleBillingController.html" translate="no">PlausibleWeb.Api.PaddleBillingController</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Receives Paddle Billing webhooks.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="PlausibleWeb.Api.PaddleClassicController.html" translate="no">PlausibleWeb.Api.PaddleClassicController</a>
 
   </div>
@@ -3875,6 +4067,15 @@ One small dot per step, with completed and current steps highlighted.</p></div>
   </div>
 
     <div class="summary-synopsis"><p>Reusable icon components</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.Components.NumberedPagination.html" translate="no">PlausibleWeb.Components.NumberedPagination</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Pagination with page number links and baked in truncation logic.</p></div>
 
 </div>
 <div class="summary-row">
@@ -4209,20 +4410,6 @@ to the Plausible frontend.</p></div>
 <div class="summary-row">
   <div class="summary-signature">
     <a href="PlausibleWeb.GoogleAnalyticsView.html" translate="no">PlausibleWeb.GoogleAnalyticsView</a>
-
-  </div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="PlausibleWeb.HelpScoutController.html" translate="no">PlausibleWeb.HelpScoutController</a>
-
-  </div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="PlausibleWeb.HelpScoutView.html" translate="no">PlausibleWeb.HelpScoutView</a>
 
   </div>
 
@@ -4816,7 +5003,10 @@ mount and reconnect.</p></div>
 
   </div>
 
-    <div class="summary-synopsis"><p>LiveView for Team setup</p></div>
+    <div class="summary-synopsis"><p>LiveView that lets the <code class="inline">current_user</code> name a new team and invite team
+members. The LiveView creates the new team from scratch, or converts the
+user's &quot;My personal sites&quot; team into it. &quot;My personal sites&quot; is the team
+that the user owns and that is not set up yet.</p></div>
 
 </div>
 <div class="summary-row">
@@ -4865,7 +5055,64 @@ on top of the React dashboard.</p></div>
   </div>
 
     <div class="summary-synopsis"><p>Model Context Protocol (MCP) endpoint over Streamable HTTP, implementing the
-stateless <code class="inline">2026-07-28</code> revision of the protocol.</p></div>
+stateless <code class="inline">2026-07-28</code> revision of the protocol. Clients on <code class="inline">2025-11-25</code>
+are served without sessions.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Message.html" translate="no">PlausibleWeb.MCP.Message</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>A JSON-RPC 2.0 message: a request (with an <code class="inline">id</code>) or a notification (without).</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Protocol.html" translate="no">PlausibleWeb.MCP.Protocol</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The rules and the wire format of the Model Context Protocol (MCP).</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.RateLimit.html" translate="no">PlausibleWeb.MCP.RateLimit</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Rate limits for MCP requests.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.TestTools.html" translate="no">PlausibleWeb.MCP.TestTools</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>MCP tools that the MCP conformance suite calls in the E2E tests.
+<code class="inline">config/e2e_test.exs</code> adds them to <a href="PlausibleWeb.MCP.Tools.html"><code class="inline">PlausibleWeb.MCP.Tools</code></a>.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Tool.html" translate="no">PlausibleWeb.MCP.Tool</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The behaviour of a single MCP tool. See <a href="PlausibleWeb.MCP.Tools.html"><code class="inline">PlausibleWeb.MCP.Tools</code></a> for a
+list of all tools.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.MCP.Tools.html" translate="no">PlausibleWeb.MCP.Tools</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>The tools the MCP server offers, and how to call them.</p></div>
 
 </div>
 <div class="summary-row">
@@ -5478,6 +5725,16 @@ for version tracking and rollout logic.</p></div>
 </div>
 <div class="summary-row">
   <div class="summary-signature">
+    <a href="PlausibleWeb.Plugs.RecordApiRequest.html" translate="no">PlausibleWeb.Plugs.RecordApiRequest</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p>Records each REST API request in <a href="Plausible.ApiRequestLog.html"><code class="inline">Plausible.ApiRequestLog</code></a> when the
+response is sent, including errors from later plugs.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
     <a href="PlausibleWeb.Plugs.SecureEmbedHeaders.html" translate="no">PlausibleWeb.Plugs.SecureEmbedHeaders</a>
 
   </div>
@@ -5501,6 +5758,16 @@ for version tracking and rollout logic.</p></div>
   </div>
 
     <div class="summary-synopsis"><p>Plug for bumping timeout on user session on every dashboard request.</p></div>
+
+</div>
+<div class="summary-row">
+  <div class="summary-signature">
+    <a href="PlausibleWeb.RawBodyReader.html" translate="no">PlausibleWeb.RawBodyReader</a>
+
+  </div>
+
+    <div class="summary-synopsis"><p><a href="https://hexdocs.pm/plug/1.20.3/Plug.Parsers.html"><code class="inline">Plug.Parsers</code></a> body reader that keeps the raw request body in
+<code class="inline">conn.private[:raw_body]</code> for webhooks verified over the exact bytes sent.</p></div>
 
 </div>
 <div class="summary-row">
@@ -5712,18 +5979,6 @@ Authentication.</p></div>
     <div class="summary">
 <div class="summary-row">
   <div class="summary-signature">
-    <a href="Mix.Tasks.CancelSubscription.html" translate="no">mix cancel_subscription</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>This task is meant to replicate the behavior of cancelling
-a subscription. On production, this action is initiated by
-a Paddle webhook. Currently, only the subscription status
-is changed with that action.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
     <a href="Mix.Tasks.DownloadCountryDatabase.html" translate="no">mix download_country_database</a>
 
   </div>
@@ -5753,44 +6008,6 @@ The dashboard uses it for two things.
 First, to render country flags the same way as the BE does.
 Secondly, to map visitors by country to the country shapes in the world map. This is needed
 because country shapes are identified in the geography dataset only with their alpha3 code.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="Mix.Tasks.PaddleClassic.CreateProdPlans.html" translate="no">mix paddle_classic.create_prod_plans</a>
-
-  </div>
-
-    <div class="summary-synopsis"><h2 id="utility-for-creating-paddle-plans-for-production-use" class="section-heading">
-  <a href="#utility-for-creating-paddle-plans-for-production-use" class="hover-link">
-    <i class="ri-link-m" aria-hidden="true"></i>
-  </a>
-  <span class="text">Utility for creating Paddle plans for production use.</span>
-</h2>
-<p>Takes a single <code class="inline">filename</code> argument which should be of format
-<code class="inline">input_plans_v*.json</code>. That file should live in the <code class="inline">/priv</code> directory next
-to all other plans and it should contain the necessary information about
-the production plans to be created.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="Mix.Tasks.PaddleClassic.CreateSandboxPlans.html" translate="no">mix paddle_classic.create_sandbox_plans</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>Utility for creating Sandbox plans that are used on staging. The product of
-this task is a <code class="inline">sandbox_plans_v*.json</code> file matching with the production
-plans, just with the monthly/yearly product_id's of the sandbox plans.</p></div>
-
-</div>
-<div class="summary-row">
-  <div class="summary-signature">
-    <a href="Mix.Tasks.PaddleClassic.PullSandboxSubscription.html" translate="no">mix paddle_classic.pull_sandbox_subscription</a>
-
-  </div>
-
-    <div class="summary-synopsis"><p>Mix task for creating subscriptions in dev environment via Paddle API.</p></div>
 
 </div>
 <div class="summary-row">
